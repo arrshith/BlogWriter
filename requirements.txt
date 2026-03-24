@@ -1,0 +1,11 @@
+langchain
+langgraph
+langchain-google-genai
+pydantic
+pydantic-settings
+python-dotenv
+streamlit
+pandas
+langchain-groq
+fastapi
+uvicorn
